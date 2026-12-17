@@ -518,3 +518,5 @@
 - 官方资料确认 SICAM Microgrid Control 用于微网内可再生电源、储能、负荷的协调；Omnivise Hybrid Control 基于 T3000，面向复杂混合场站，与 SCADA 和 EMS 配合。
 - Siemens Gamesa 官方服务资料确认风机诊断和 SCADA 升级；Siemens Energy 官方海上风电控制页确认 T3000/Omnivise 在海上风场监控与混合运行中的角色。
 - 矩阵应同时展示“功能层级 × 硬件/软件 × 典型场景 × 供货主体/第三方边界”，并用组合示例说明各层怎样连在一起。
+
+100 MW 为设施总负荷，应用按独立情景估算。
