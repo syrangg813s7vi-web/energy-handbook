@@ -54,6 +54,10 @@ features:
     details: 从接口碎片化、物理语义、多设备状态和安全控制出发，看MHS如何在Agent与硬件之间建立统一层。
     link: /insights/model-hardware-standard-problem-solution
     linkText: 阅读MHS问题与解决方案
+  - title: 一座 100 MW 的 AI 数据中心有多大？
+    details: 从 14.5 万张昇腾卡到每天 240 万度电，一张表看懂算力、用电量和电费。
+    link: /insights/ai-data-center-100mw
+    linkText: 查看数据中心用电简表
   - title: 看懂RK3588 AI边缘计算盒
     details: 用三张表了解硬件配置、6 TOPS NPU适合部署的模型，以及厂家宣称支持的AI应用。
     link: /insights/rk3588-ai-edge-box

@@ -1066,3 +1066,6 @@
 ### 错误记录
 
 - 独立工作树首次执行 `npm run check` 时，23 项测试通过，但未安装依赖导致 `vitepress: command not found`。按锁文件执行 `npm ci` 后重跑。
+
+## 100 MW 数据中心简表
+发布 Markdown、首页与导航。验证构建、链接与数字，回退时撤销文章提交。
